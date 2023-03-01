@@ -6,17 +6,5 @@ bla bla bla
 bla bla bla
 
 # Starter guide
+Use the navigation  bar at the right to read more about the subjects and how to use them
 
-## The dataset Class
-
-## Importing a dataset
-
-## Visualizations
-
-## Quality control (QC)
-
-## Gaps filling
-
-## Analysis
-
-## GUI
